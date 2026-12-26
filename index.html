@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>日迹 · 每天留下一点痕迹</title>
+<meta name="description" content="一天记一笔，年底长出一份只属于你的年度报告。">
+<meta name="theme-color" content="#f6f2ea">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=3">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-title" content="日迹">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">日</span>
+      <span class="brand-text">
+        <strong>日迹</strong>
+        <small>DAYTRACE</small>
+      </span>
+    </div>
+
+    <nav class="nav" id="nav">
+      <a class="nav-item" href="#/today" data-route="today">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>
+        <span>今天</span>
+      </a>
+      <a class="nav-item" href="#/calendar" data-route="calendar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>
+        <span>日历</span>
+      </a>
+      <a class="nav-item" href="#/stats" data-route="stats">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>
+        <span>统计</span>
+      </a>
+      <a class="nav-item" href="#/report" data-route="report">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8h5M9 12.5h7M9 16h5"/></svg>
+        <span>年报</span>
+      </a>
+      <a class="nav-item" href="#/settings" data-route="settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></svg>
+        <span>设置</span>
+      </a>
+    </nav>
+
+    <div class="side-foot">
+      <p class="storage-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+        数据只存在本机浏览器
+      </p>
+      <button class="text-btn" data-action="export">导出备份</button>
+    </div>
+  </aside>
+
+  <main class="main" id="view" aria-live="polite"></main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+
+<script src="assets/store.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/share.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

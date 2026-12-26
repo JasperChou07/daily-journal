@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ba4640"/>
+      <stop offset="0.46" stop-color="#e87a4c"/>
+      <stop offset="0.72" stop-color="#f8c472"/>
+      <stop offset="1" stop-color="#fad894"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#804138"/>
+      <stop offset="1" stop-color="#3c2029"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe6ac" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe6ac" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect width="180" height="180" rx="38"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="180" height="180" fill="url(#sky)"/>
+    <circle cx="126" cy="125" r="56" fill="url(#glow)"/>
+    <circle cx="126" cy="125" r="22.5" fill="#ffe9b6"/>
+    <rect y="139.5" width="180" height="40.5" fill="url(#water)"/>
+    <path d="M0 139.5h180" stroke="#ffe4b4" stroke-opacity="0.55" stroke-width="1.4"/>
+    <g stroke="#ffdea4" stroke-opacity="0.32" stroke-width="1.8" stroke-linecap="round">
+      <path d="M104 148h44"/>
+      <path d="M111 158h30"/>
+      <path d="M118 167h16"/>
+    </g>
+    <text x="90" y="54" text-anchor="middle" dominant-baseline="middle"
+      font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans SC',sans-serif"
+      font-size="53" font-weight="700" fill="#fff9f1" letter-spacing="1">日迹</text>
+  </g>
+</svg>
